@@ -88,3 +88,20 @@ docs/source/_autosummary
 /old_runs/
 /src/mcfacts/inputs/data/surrogate.joblib
 /mcfacts.prof
+
+
+# Initial Binary Population Project
+*~
+
+!/john_final_project/run_all_binary_fractions.sh
+
+!/john_final_project/runs_source_10/
+!/john_final_project/runs_source_10/**
+
+!/john_final_project/runs_fraction_*/
+/john_final_project/runs_fraction_*/*
+!/john_final_project/runs_fraction_*/settings.ini
+!/john_final_project/runs_fraction_*/population_*.txt
+!/john_final_project/runs_fraction_*/gal*/
+/john_final_project/runs_fraction_*/gal*/*
+!/john_final_project/runs_fraction_*/gal*/*_s01_blackholes_binary.txt

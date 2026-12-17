@@ -18,6 +18,7 @@ from mcfacts.modules.disk_capture import EvolveRetrogradeBlackHoles, RecaptureBi
 from mcfacts.modules.dynamics import SingleBlackHoleDynamics, BinaryBlackHoleDynamics, BinaryBlackHoleIonization, \
     BinaryBlackHoleSpheroidDynamics, BinaryBlackHoleEccDynamics
 from mcfacts.modules.formation import BinaryBlackHoleFormation
+from mcfacts.modules.initial_binary_population import InitialBinaryPopulation
 from mcfacts.modules.gas_hardening import BinaryBlackHoleGasHardening
 from mcfacts.modules.gw import BinaryBlackHoleEvolveGW, InnerBlackHoleDynamics
 from mcfacts.modules.merge import ProcessBinaryBlackHoleMergers, ProcessEMRIMergers
@@ -66,6 +67,7 @@ def run_galaxy(
     pre_timeline.add_timeline_actor(InitialStarReclassification())
     pre_timeline.add_timeline_actor(InitialBlackHoleReclassification())
     pre_timeline.add_timeline_actor(SingleBlackHoleRealityCheck())
+    pre_timeline.add_timeline_actor(InitialBinaryPopulation(galaxy_id=galaxy.galaxy_id))
 
     galaxy.run(pre_timeline, agn_disk)
 
